@@ -10,11 +10,31 @@
     }
 
     // Repetição para percorrer a lista de chamados cadastrados.
+    // Lista os chamados e contabiliza seus status.
     public void ListarChamados()
     {
+        int abertos = 0;
+        int fechados = 0;
+
         foreach (Chamado chamado in chamados)
         {
             Console.WriteLine($"Chamado nº {chamado.NumeroChamado} - {chamado.Cliente} - {chamado.Status}");
+
+            // Verifica se o chamado está aberto 
+            if (chamado.Status == StatusChamado.Aberto)
+            {
+                abertos++; // Acrescenta 1 ao contador de abertos.
+            }
+            // verifica se o chamado está fechado
+            else if (chamado.Status == StatusChamado.Fechado)
+            {
+                fechados++; // Acrescenta 1 ao contador de fechados.
+            }
         }
+        // Cria uma linha em branco
+        Console.WriteLine();
+        // Exibe os totais após percorrer toda a lista.
+        Console.WriteLine($"Total de chamados abertos: {abertos}");
+        Console.WriteLine($"Total de chamados fechados: {fechados}");
     }
 }

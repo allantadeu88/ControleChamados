@@ -11,6 +11,9 @@ Console.WriteLine(chamado1.PrazoSLA);
 Console.WriteLine($"Status do chamado {chamado1.Status}");
 Console.WriteLine($"Data de fechamento: {chamado1.DataFechamento}");
 gerenciador.Cadastrar(chamado1);
+// Cria linhas em branco.
+Console.WriteLine();
+Console.WriteLine();
 
 
 Chamado chamado2= new Chamado("Fabrica de chocolate", "Kyocera ECOSYS M3655idn", "Erro 7400 na tela");
