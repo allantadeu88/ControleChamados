@@ -16,6 +16,7 @@ class Chamado
         Problema = problema;
         // DateTime.Now retorna a data e a hora atuais.
         DataAbertura = DateTime.Now;
+
         //AddHours() serve para acrescentar horas a uma data.
         // Acrescenta 24 horas à data de abertura
         PrazoSLA = DataAbertura.AddHours(24);
@@ -39,6 +40,13 @@ class Chamado
 
     // Situação atual do chamado
     public StatusChamado Status { get; private set; }
+
+    // Método responsável pelo fechamento do chamado
+    public void Fechar()
+    {
+        Status = StatusChamado.Fechado;
+        DataFechamento = DateTime.Now;
+    }
 
 
 }
