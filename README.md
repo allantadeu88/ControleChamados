@@ -2,8 +2,7 @@
 ## Sobre o projeto
 
 Sistema de controle de chamados técnicos de campo,
-desenvolvido em C# como projeto prático de mentoria.
-
+desenvolvido em C#
 ## Objetivo
 
 Desenvolver conhecimentos em programação orientada
