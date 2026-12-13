@@ -1,4 +1,5 @@
-﻿Chamado chamado1 = new Chamado("Colegio ABC", "Ricoh IM 4510", "Atolamento de papel");
+﻿GerenciadorChamados gerenciador = new GerenciadorChamados();
+Chamado chamado1 = new Chamado("Colegio ABC", "Ricoh SP 4510SF", "Atolamento de papel");
 chamado1.Fechar();
 
 Console.WriteLine($"Chamado nº {chamado1.NumeroChamado}");
@@ -9,6 +10,7 @@ Console.WriteLine(chamado1.DataAbertura);
 Console.WriteLine(chamado1.PrazoSLA);
 Console.WriteLine($"Status do chamado {chamado1.Status}");
 Console.WriteLine($"Data de fechamento: {chamado1.DataFechamento}");
+gerenciador.Cadastrar(chamado1);
 
 
 Chamado chamado2= new Chamado("Fabrica de chocolate", "Kyocera ECOSYS M3655idn", "Erro 7400 na tela");
@@ -20,5 +22,8 @@ Console.WriteLine(chamado2.Problema);
 Console.WriteLine(chamado2.DataAbertura);
 Console.WriteLine(chamado2.PrazoSLA);
 Console.WriteLine($"Status do chamado: {chamado2.Status}");
+gerenciador.Cadastrar(chamado2);
+
+gerenciador.ListarChamados();
 
 
