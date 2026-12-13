@@ -1,4 +1,5 @@
 ﻿GerenciadorChamados gerenciador = new GerenciadorChamados();
+//Chamado nº 1
 Chamado chamado1 = new Chamado("Colegio ABC", "Ricoh SP 4510SF", "Atolamento de papel");
 chamado1.Fechar();
 
@@ -15,7 +16,7 @@ gerenciador.Cadastrar(chamado1);
 Console.WriteLine();
 Console.WriteLine();
 
-
+//Chamado nº 2
 Chamado chamado2= new Chamado("Fabrica de chocolate", "Kyocera ECOSYS M3655idn", "Erro 7400 na tela");
 
 Console.WriteLine($"Chamado nº {chamado2.NumeroChamado}");
@@ -26,6 +27,39 @@ Console.WriteLine(chamado2.DataAbertura);
 Console.WriteLine(chamado2.PrazoSLA);
 Console.WriteLine($"Status do chamado: {chamado2.Status}");
 gerenciador.Cadastrar(chamado2);
+// Cria linhas em branco.
+Console.WriteLine();
+Console.WriteLine();
+
+//Chamado nº 3
+Chamado chamado3 = new Chamado("Papelaria", "Samsung M4070", "Impressões manchadas");
+chamado3.IniciarDeslocamento();
+
+Console.WriteLine($"Chamado nº {chamado3.NumeroChamado}");
+Console.WriteLine(chamado3.Cliente);
+Console.WriteLine(chamado3.Equipamento);
+Console.WriteLine(chamado3.Problema);
+Console.WriteLine(chamado3.DataAbertura);
+Console.WriteLine(chamado3.PrazoSLA);
+Console.WriteLine($"Status do chamado: {chamado3.Status.ToString().Replace("EmDeslocamento", "Em deslocamento")}");
+gerenciador.Cadastrar(chamado3);
+// Cria linhas em branco.
+Console.WriteLine();
+Console.WriteLine();
+
+// Chamado nº 4
+Chamado chamado4 = new Chamado("Super Mecado", "brother dcp 5652dn", "Erro ao scannear");
+chamado4.IniciarAtendimento();
+
+Console.WriteLine($"Chamado nº {chamado4.NumeroChamado}");
+Console.WriteLine(chamado4.Cliente);
+Console.WriteLine(chamado4.Equipamento);
+Console.WriteLine(chamado4.Problema);
+Console.WriteLine(chamado4.DataAbertura);
+Console.WriteLine(chamado4.PrazoSLA);
+Console.WriteLine($"Status do chamado: {chamado4.Status.ToString().Replace("EmAtendimento", "Em atendimento")}");
+gerenciador.Cadastrar(chamado4);
+
 
 gerenciador.ListarChamados();
 

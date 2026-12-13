@@ -2,8 +2,8 @@
 public enum StatusChamado
 {
     Aberto,
-    EmDeslocamento,
-    EmAtendimento,
+    Deslocamento,
+    Atendimento,
     Fechado
 
 }

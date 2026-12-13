@@ -1,6 +1,4 @@
-﻿using static System.Runtime.InteropServices.JavaScript.JSType;
-
-class Chamado
+﻿class Chamado
 {
     // Contador de chamados
     private static int contador = 0;
@@ -47,7 +45,16 @@ class Chamado
         Status = StatusChamado.Fechado;
         DataFechamento = DateTime.Now;
     }
-
+    // Altera o status do chamado para em deslocamento.
+    public void IniciarDeslocamento()
+    {
+        Status = StatusChamado.Deslocamento;
+    }
+    // Altera o status do chamado para em Atendimento.
+    public void IniciarAtendimento()
+    {
+        Status = StatusChamado.Atendimento;
+    }
 
 }
 
