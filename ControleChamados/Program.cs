@@ -1,9 +1,18 @@
 ﻿Chamado chamado1 = new Chamado("Colegio ABC", "Ricoh IM 4510", "Atolamento de papel");
 
-Console.WriteLine(chamado1.NumeroChamado);
+Console.WriteLine($"Chamado nº {chamado1.NumeroChamado}");
 Console.WriteLine(chamado1.Cliente);
 Console.WriteLine(chamado1.Equipamento);
 Console.WriteLine(chamado1.Problema);
 Console.WriteLine(chamado1.DataAbertura);
 Console.WriteLine(chamado1.PrazoSLA);
 Console.WriteLine(chamado1.Status);
+
+Chamado chamado2= new Chamado("Fabrica de chocolate", "Kyocera ECOSYS M3655idn", "Erro 7400 na tela");
+Console.WriteLine($"Chamado nº {chamado2.NumeroChamado}");
+Console.WriteLine(chamado2.Cliente);
+Console.WriteLine(chamado2.Equipamento);
+Console.WriteLine(chamado2.Problema);
+Console.WriteLine(chamado2.DataAbertura);
+Console.WriteLine(chamado2.PrazoSLA);
+Console.WriteLine(chamado2.Status);
