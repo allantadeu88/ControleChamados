@@ -16,6 +16,7 @@
         int abertos = 0;
         int fechados = 0;
 
+        // Repetição que percorre a lista de chamados
         foreach (Chamado chamado in chamados)
         {
             Console.WriteLine($"Chamado nº {chamado.NumeroChamado} - {chamado.Cliente} - {chamado.Status}");
@@ -36,5 +37,18 @@
         // Exibe os totais após percorrer toda a lista.
         Console.WriteLine($"Total de chamados abertos: {abertos}");
         Console.WriteLine($"Total de chamados fechados: {fechados}");
+    }
+
+    // Lista somente os chamados com status aberto.
+    public void ListarChamadosAbertos()
+    {
+        // Repetição que percorre a lista de chamados
+        foreach (Chamado chamado in chamados)
+        {
+            if (chamado.Status == StatusChamado.Aberto)
+            {
+                Console.WriteLine($"Chamado nº {chamado.NumeroChamado} - {chamado.Cliente}");
+            }
+        }
     }
 }

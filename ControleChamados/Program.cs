@@ -29,4 +29,8 @@ gerenciador.Cadastrar(chamado2);
 
 gerenciador.ListarChamados();
 
+Console.WriteLine();
+Console.WriteLine("Lista de chamados abertos:");
+gerenciador.ListarChamadosAbertos();
+
 
