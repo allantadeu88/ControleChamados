@@ -51,4 +51,18 @@
             }
         }
     }
+
+    // Localiza e fecha um chamado pelo seu número.
+    public void FecharChamado(int numero)
+    {
+        // Percorre a lista de chamados cadastrados.
+        foreach (Chamado chamado in chamados)
+        {
+            // Verifica se o número do chamado é igual ao número recebido.
+            if (chamado.NumeroChamado == numero)
+            {
+                chamado.Fechar();
+            }
+        }
+    }
 }

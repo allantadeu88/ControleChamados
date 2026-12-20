@@ -48,7 +48,7 @@ Console.WriteLine();
 Console.WriteLine();
 
 // Chamado nº 4
-Chamado chamado4 = new Chamado("Super Mecado", "brother dcp 5652dn", "Erro ao scannear");
+Chamado chamado4 = new Chamado("Mecado", "brother dcp 5652dn", "Erro ao scannear");
 chamado4.IniciarAtendimento();
 
 Console.WriteLine($"Chamado nº {chamado4.NumeroChamado}");
@@ -66,5 +66,12 @@ gerenciador.ListarChamados();
 Console.WriteLine();
 Console.WriteLine("Lista de chamados abertos:");
 gerenciador.ListarChamadosAbertos();
+
+// Testa o fechamento do chamado pelo seu número.
+gerenciador.FecharChamado(2);
+
+Console.WriteLine();
+Console.WriteLine("Lista atualizada após fechamento:");
+gerenciador.ListarChamados();
 
 
