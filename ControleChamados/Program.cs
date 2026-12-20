@@ -74,4 +74,7 @@ Console.WriteLine();
 Console.WriteLine("Lista atualizada após fechamento:");
 gerenciador.ListarChamados();
 
+// Salva a lista de chamados em um arquivo JSON.
+gerenciador.SalvarChamados();
+
 

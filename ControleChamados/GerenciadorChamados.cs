@@ -65,4 +65,11 @@
             }
         }
     }
+
+    // Envia a lista de chamados para ser salva em JSON.
+    public void SalvarChamados()
+    {
+        ArquivoJson arquivo = new ArquivoJson();
+        arquivo.Salvar(chamados);
+    }
 }
