@@ -77,11 +77,3 @@ Atualmente, as funcionalidades são demonstradas pelo console, utilizando chamad
 ## Autor
 
 Allan Tadeu dos Santos
-
-```bash
-dotnet run --project ControleChamados
-```
-
-## Situação do projeto
-
-Em desenvolvimento.
