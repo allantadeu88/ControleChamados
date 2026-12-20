@@ -1,4 +1,8 @@
-﻿class Chamado
+﻿// Importa ferramentas para configurar a conversão de dados em JSON e sua recuperação.
+using System.Text.Json.Serialization;
+
+// Nesta classe teremos sobrecarga de construtores que são 2 construtores na mesma classe
+class Chamado
 {
     // Contador de chamados
     private static int contador = 0;
@@ -24,6 +28,30 @@
         // Todo chamado inicia com o status Aberto
         Status = StatusChamado.Aberto;
     }
+
+    // Construtor responsável por recuperar os chamados salvos no JSON.
+    [JsonConstructor]
+    public Chamado(int numeroChamado, string cliente, string equipamento,
+        string problema, DateTime dataAbertura, DateTime prazoSLA,
+        DateTime? dataFechamento, StatusChamado status)
+    {
+        // Atribui às propriedades os valores recuperados do JSON.
+        NumeroChamado = numeroChamado;
+        Cliente = cliente;
+        Equipamento = equipamento;
+        Problema = problema;
+        DataAbertura = dataAbertura;
+        PrazoSLA = prazoSLA;
+        DataFechamento = dataFechamento;
+        Status = status;
+
+        // Atualiza o contador para evitar números de chamados repetidos.
+        if (numeroChamado > contador)
+        {
+            contador = numeroChamado;
+        }
+    }
+
 
     // Informações basicas do chamado
     public int NumeroChamado { get; }

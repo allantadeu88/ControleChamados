@@ -15,4 +15,20 @@ class ArquivoJson
 
     }
 
+    // Método responsável por recuperar os chamados salvos.
+    public List<Chamado> Carregar()
+    {
+        // Se o arquivo não existir, retorna uma lista vazia.
+        if (!File.Exists("chamados.json"))
+        {
+            return new List<Chamado>();
+        }
+
+        // Lê o conteúdo do arquivo JSON.
+        string json = File.ReadAllText("chamados.json");
+
+        // Transforma o texto JSON em uma lista de chamados.
+        return JsonSerializer.Deserialize<List<Chamado>>(json) ?? new List<Chamado>();
+    }
+
 }
