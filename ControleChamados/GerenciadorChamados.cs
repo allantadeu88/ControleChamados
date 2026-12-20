@@ -114,4 +114,18 @@
             }
         }
     }
+
+    // Método responsável por listar os chamados de acordo com o status.
+    public void ListarPorStatus(StatusChamado status)
+    {
+        // Percorre a lista de chamados cadastrados.
+        foreach (Chamado chamado in chamados)
+        {
+            // Compara o status do chamado com o status pesquisado.
+            if (chamado.Status == status)
+            {
+                Console.WriteLine($"Chamado nº {chamado.NumeroChamado} - {chamado.Cliente} - {chamado.Status}");
+            }
+        }
+    }
 }

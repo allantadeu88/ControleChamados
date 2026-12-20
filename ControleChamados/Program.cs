@@ -91,3 +91,8 @@ Console.WriteLine();
 Console.WriteLine("Pesquisa por cliente:");
 gerenciador.ListarPorCliente("Papelaria");
 
+// Testa a pesquisa de chamados pelo status.
+Console.WriteLine();
+Console.WriteLine("Pesquisa por status - Encerrados:");
+gerenciador.ListarPorStatus(StatusChamado.Fechado);
+
