@@ -100,4 +100,18 @@
         ArquivoJson arquivo = new ArquivoJson();
         chamados = arquivo.Carregar();
     }
+
+    // Método responsável por listar os chamados de um determinado cliente.
+    public void ListarPorCliente(string cliente)
+    {
+        // Percorre a lista de chamados cadastrados.
+        foreach (Chamado chamado in chamados)
+        {
+            // Verifica se o cliente do chamado é igual ao cliente pesquisado.
+            if (chamado.Cliente == cliente)
+            {
+                Console.WriteLine($"Chamado nº {chamado.NumeroChamado} - {chamado.Cliente} - {chamado.Status}");
+            }
+        }
+    }
 }

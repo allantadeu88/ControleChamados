@@ -86,5 +86,8 @@ Console.WriteLine();
 Console.WriteLine("Lista de chamados em aberto:");
 gerenciador.ListarChamadosAbertos();
 
-
+// Testa a pesquisa de chamados pelo nome do cliente.
+Console.WriteLine();
+Console.WriteLine("Pesquisa por cliente:");
+gerenciador.ListarPorCliente("Papelaria");
 
