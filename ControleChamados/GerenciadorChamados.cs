@@ -128,4 +128,32 @@
             }
         }
     }
+
+    // Lista os chamados em aberto por ordem de urgência do SLA.
+    public void ListarPorSLA()
+    {
+        // Seleciona os chamados não encerrados e ordena pelo prazo do SLA.
+        var chamadosOrdenados = chamados
+            .Where(chamado => chamado.Status != StatusChamado.Fechado)
+            .OrderBy(chamado => chamado.PrazoSLA);
+
+        // Percorre e exibe os chamados ordenados pela urgência do SLA.
+        foreach (Chamado chamado in chamadosOrdenados)
+        {
+            // Calcula o tempo restante até o vencimento do SLA.
+            TimeSpan tempoRestante = chamado.PrazoSLA - DateTime.Now;
+
+            // Verifica se o prazo do SLA está vencido.
+            if (tempoRestante.TotalHours < 0)
+            {
+                Console.WriteLine($"Chamado nº {chamado.NumeroChamado} - {chamado.Cliente} - SLA vencido");
+            }
+            else
+            {
+                Console.WriteLine($"Chamado nº {chamado.NumeroChamado} - {chamado.Cliente} - Restam {tempoRestante.TotalHours:F2} horas");
+            }
+        }
+
+
+    }
 }

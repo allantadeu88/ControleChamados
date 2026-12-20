@@ -96,3 +96,8 @@ Console.WriteLine();
 Console.WriteLine("Pesquisa por status - Encerrados:");
 gerenciador.ListarPorStatus(StatusChamado.Fechado);
 
+// Exibe os chamados por ordem de urgência do SLA.
+Console.WriteLine();
+Console.WriteLine("Chamados por urgência do SLA:");
+gerenciador.ListarPorSLA();
+
